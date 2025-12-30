@@ -1,0 +1,22 @@
+﻿<Window x:Class="OnTap.Window2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OnTap"
+        mc:Ignorable="d"
+        Title="Window2" Height="450" Width="800" FontFamily="Times New Roman" FontSize="20" Loaded="www">
+    <Grid>
+        <DataGrid Name="dvgthongke" AutoGenerateColumns="False" AlternatingRowBackground="AntiqueWhite" CanUserAddRows="False" HorizontalAlignment="Left" Height="199" Margin="10,110,0,0" VerticalAlignment="Top" Width="763" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="dvgthongke_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã SP" Binding="{Binding MaSP}"/>
+                <DataGridTextColumn Header="Tên SP" Binding="{Binding TenSP}"/>
+                <DataGridTextColumn Header="Tên loại sản phẩm" Binding="{Binding TenLoai}"/>
+                <DataGridTextColumn Header=" số lượng" Binding="{Binding SoLuong}"/>
+                <DataGridTextColumn Header="đơn giá" Binding="{Binding DonGia}"/>
+                <DataGridTextColumn Header="Thành tiền" Binding="{Binding ThanhTien}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Window>

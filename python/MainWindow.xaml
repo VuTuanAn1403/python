@@ -1,0 +1,38 @@
+﻿<Window x:Class="OnTap.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OnTap"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" FontFamily="Times New Roman" FontSize="20" Loaded="Windowloaded">
+    <Grid>
+        <Label Content="Mã sản phẩm" HorizontalAlignment="Left" Margin="110,34,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.4,-1.663"/>
+        <Label Content="Tên Sp" HorizontalAlignment="Left" Margin="110,65,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.058,-1.794"/>
+        <Label Content="Mã loại SP" HorizontalAlignment="Left" Margin="110,96,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.305,-1.787"/>
+        <Label Content="Đơn giá" HorizontalAlignment="Left" Margin="110,127,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.619,-0.11"/>
+        <Label Content="Số lượng" HorizontalAlignment="Left" Margin="110,158,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.469,-0.461"/>
+        <DataGrid Name="dgvSanPham" AutoGenerateColumns="False" AlternatingRowBackground="AntiqueWhite" CanUserAddRows="False" HorizontalAlignment="Left" Height="142" Margin="66,196,0,0" VerticalAlignment="Top" Width="704" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="dgvSanPham_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã SP" Binding="{Binding MaSP}"/>
+                <DataGridTextColumn Header="Tên SP" Binding="{Binding TenSP}"/>
+                <DataGridTextColumn Header="Mã loại SP" Binding="{Binding MaLoai}"/>
+                <DataGridTextColumn Header="Số Lượng" Binding="{Binding SoLuong}"/>
+                <DataGridTextColumn Header="Đơn giá" Binding="{Binding DonGia}"/>
+                <DataGridTextColumn Header="Thành tiền" Binding="{Binding ThanhTien}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Content="Thêm" HorizontalAlignment="Left" Margin="110,371,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <Button Click="SuaSP" Content="Sửa" HorizontalAlignment="Left" Margin="230,371,0,0" VerticalAlignment="Top"/>
+        <Button Click="XoaSP" Content="Xóa" HorizontalAlignment="Left" Margin="335,371,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.028,-0.444"/>
+        <Button Click="TimSP" Content="Tìm" HorizontalAlignment="Left" Margin="443,371,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.159,-0.023"/>
+        <Button Click="ThongKe" Content="Thống kê" HorizontalAlignment="Left" Margin="557,371,0,0" VerticalAlignment="Top"/>
+        <TextBox Name="matxt" HorizontalAlignment="Left" Margin="234,38,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" TextChanged="TextBox_TextChanged"/>
+        <TextBox Name="tentxt" HorizontalAlignment="Left" Margin="234,69,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBox Name="soluongtxt" HorizontalAlignment="Left" Margin="234,162,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBox Name="dongiatxt" HorizontalAlignment="Left" Margin="234,131,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <ComboBox Name="loaisptxt" HorizontalAlignment="Left" Margin="234,98,0,0" VerticalAlignment="Top" Width="120"/>
+        <DatePicker HorizontalAlignment="Left" Margin="394,96,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>
